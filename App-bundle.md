@@ -1,14 +1,12 @@
-# Tooloop app bundle
-
 ## Bundle structure
 
 ZIP file containing:
 
-<APP_NAME> - <VERSION>.zip
+`APP_NAME-VERSION.zip`
 
 ```
 ./
-|- bundle.definition
+|- app.definition
 |- preview-image.jpg (320 × 180 px)
 |- README.md
 |- LICENSE.md
@@ -27,49 +25,49 @@ ZIP file containing:
 |
 +- settings/ (optional)
     |- controller.py
-    |- settings.html
-    |- widget.html
+    |- settings_panel.html
+    |- dashboard_widget.html
 ```
 
 ## Bundle infos
 
-bundle.definition
+`app.definition`
 
 ```
-bundle_definition = {
-  'name': 'Awesome Super Trooper',
-  'description': '256 characters short description',
-  'media': [
+{
+  "name": "Awesome Super Trooper",
+  "description": "256 characters short description",
+  "media": [
     {
-      'type': 'video',
-      'url': 'https://youtu.be/GynFoGzOWds',
-      'description': 'Awesome Super Trooper 1.0 will so make you happy'
+      "type": "video",
+      "url": "https://youtu.be/GynFoGzOWds",
+      "description": "Description of video 1"
     }, {
-      'type': 'image',
-      'url': 'https://www.cool-dude.com/awesome-super-trooper/img/app-preview-1.jpg',
-      'description': 'The new admin panel gives you complete control'
+      "type": "image",
+      "url": "https://www.cool-dude.com/awesome-super-trooper/img/app-preview-1.jpg",
+      "description": "Description of image 1"
     }, {
-      'type': 'image',
-      'url': 'https://www.cool-dude.com/awesome-super-trooper/img/app-preview-2.jpg',
-      'description': 'Up to 100 layers'
+      "type": "image",
+      "url": "https://www.cool-dude.com/awesome-super-trooper/img/app-preview-2.jpg",
+      "description": "Description of image 2"
     }, {
-      'type': 'video',
-      'url': 'https://vimeo.com/6912147',
-      'description': 'Getting started'
+      "type": "video",
+      "url": "https://vimeo.com/6912147",
+      "description": "Description of video 2"
     }
   ],
-  'version': '1.0',
-  'last_updated': '2017-01-22',
-  'license': 'Commercial',
-  'price_euro': 29,
-  'category': 'Tools',
-  'tags': ['media', 'and', 'shit'],
-  'developer': 'Cool dude',
-  'support_url': 'http://www.cool-dude.com/awesome-super-trooper/',
-  'compatibility': {
-    'S': False,
-    'M': True,
-    'L': True
+  "version": "1.0",
+  "last_updated": "2017-01-22",
+  "license": "Commercial",
+  "category": "Tools",
+  "tags": ["examples"],
+  "developer": "Cool dude",
+  "support_url": "http://www.cool-dude.com/awesome-super-trooper/",
+  "compatibility": {
+    "s": "False",
+    "m": "True",
+    "l": "True"
+    "xl": "True"
   }
 }
 ```
