@@ -1,35 +1,30 @@
 ## Bundle structure
 
-ZIP file containing:
-
-`APP_NAME-VERSION.zip`
-
 ```
-./
-|- app.definition
-|- preview-image.jpg (320 × 180 px)
-|- README.md
-|- LICENSE.md
-|
-+- scripts/
-|   |- install.sh
-|   |- uninstall.sh
-|   |- start-presentation.sh
-|   |- stop-presentation.sh
-|
-+- presentation/
-|   |- ...
-|
-+- data/ (optional)
-|   |- ...
-|
-+- settings/ (optional)
-    |- controller.py
-    |- settings_panel.html
-    |- dashboard_widget.html
+- <APP_NAME>-<VERSION>/
+   |
+   |- README.md (optional)
+   |- LICENSE.md (optional)
+   |
+   +- bundle/
+   |   |- app.definition
+   |   |- preview_image.jpg (320 × 180 px)
+   |   |- install.sh (optional)
+   |   |- uninstall.sh (optional)
+   |   |- controller.py (optional)
+   |   |- settings.html (optional)
+   |
+   +- presentation/
+   |   |- start-presentation.sh
+   |   |- stop-presentation.sh
+   |   |- ...
+   |
+   +- data/ (optional)
+   |   |- ...
 ```
 
-## Bundle infos
+
+## App info file
 
 `app.definition`
 
@@ -62,7 +57,7 @@ ZIP file containing:
   "category": "Tools",
   "tags": ["examples"],
   "developer": "Cool dude",
-  "support_url": "http://www.cool-dude.com/awesome-super-trooper/",
+  "homepage": "http://www.cool-dude.com/awesome-super-trooper/",
   "compatibility": {
     "s": "False",
     "m": "True",
